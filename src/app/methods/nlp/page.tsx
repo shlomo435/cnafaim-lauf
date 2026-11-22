@@ -41,7 +41,7 @@ const FAQ = [
 export const metadata: Metadata = {
   title: 'ניתוב לשוני פיזיולוגי (NLP) בנתיבות ובדרום | כנפיים לעוף',
   description:
-    'טיפול בשיטת ניתוב לשוני פיזיולוגי (NLP) בנתיבות, בכל אזור הדרום וגם בזום. עבודה על דפוסי חשיבה, חיזוק ביטחון עצמי ושחרור חסמים רגשיים - לילדים, נערות ונשים.',
+    'ניתוב לשוני פיזיולוגי (NLP) בנתיבות, בדרום ובזום: איך נראה מפגש, למי השיטה מתאימה ואיך היא משתלבת לצד CBT. לילדים, נערות ונשים, בהתאמה אישית.',
   keywords: [
     'ניתוב לשוני פיזיולוגי',
     'NLP',
@@ -146,7 +146,7 @@ export default function NlpPage() {
         <div className="space-y-6 text-right">
           <p className="text-[1.1rem] font-light leading-[1.9]" style={{ color: C.textMid }}>
             <strong style={{ color: C.textDark, fontWeight: 600 }}>
-              אז איך נראה טיפול NLP (ניתוב לשוני פיזיולוגי)?
+              איך נראה טיפול בניתוב לשוני פיזיולוגי (NLP)?
             </strong>
           </p>
 
@@ -182,13 +182,18 @@ export default function NlpPage() {
           </p>
 
           <p className="text-[1.1rem] font-light leading-[1.9]" style={{ color: C.textMid }}>
-            זהו כלי מהיר ועוצמתי לשחרור חסמים רגשיים, שינוי הרגלים, ויצירת{' '}
-            <strong style={{ color: C.textDark, fontWeight: 600 }}>חוסן מנטלי אמיתי</strong>.
+            אצלנו NLP הוא{' '}
+            <strong style={{ color: C.textDark, fontWeight: 600 }}>ארגז כלים משלים</strong>, שמשתלב לצד CBT
+            ולא מחליף אותו. להסבר המלא על השיטה, הטכניקות ומה שהמחקר אומר עליה, ראו את{' '}
+            <Link href="/blog/nituv-leshoni-fiziologi" className="underline underline-offset-4" style={{ color: C.textDark }}>
+              המדריך המלא לניתוב לשוני פיזיולוגי
+            </Link>
+            .
           </p>
 
           <p className="text-[1.1rem] font-light leading-[1.9]" style={{ color: C.textMid }}>
-            NLP מתאים במיוחד לאנשים שרוצים לפתח ביטחון עצמי, לשחרר פחדים, לשפר ביצועים (בלימודים, בעבודה,
-            בספורט), ולשנות דפוסים רגשיים שמעכבים אותם - והכל מתוך עבודה על השורש, לא על הסימפטום.
+            NLP יכול להתאים למי שרוצה לעבוד על ביטחון עצמי, על פחדים ממוקדים, על ביצועים (בלימודים, בעבודה,
+            בספורט) או על דפוסים רגשיים שמעכבים אותו. אם זה הכלי הנכון, בודקים יחד בשיחת ההיכרות.
           </p>
         </div>
 
@@ -197,7 +202,7 @@ export default function NlpPage() {
           {[
             { title: 'עבודה עם התת-מודע', body: 'שינוי תבניות עמוקות שנוצרו מתוך חוויות עבר ומכתיבות את ההווה.' },
             { title: 'שפה פנימית חדשה',   body: 'מחליפים מסרים מחלישים במסרים מעצימים שמייצרים תנועה ואמונה.' },
-            { title: 'מהיר ועוצמתי',       body: 'תוצאות ניכרות בתהליך קצר יחסית, ללא צורך בשנים של חפירה.' },
+            { title: 'משתלב עם CBT',      body: 'כלי משלים שעובד לצד גישות מבוססות מחקר, בהתאמה אישית לכל מטופלת ומטופל.' },
           ].map((card) => (
             <div
               key={card.title}
