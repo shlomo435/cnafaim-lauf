@@ -435,6 +435,10 @@ export default function EmotionalTherapistPage() {
             { href: '/blog/mesurav-beit-sefer',        title: 'הילד לא רוצה ללכת לבית הספר',           desc: 'הסיבות לפי גיל, תסריט לבוקר, ותוכנית חזרה הדרגתית.' },
             { href: '/blog/cbt-yelad',                 title: 'טיפול CBT לילדים: איך זה עובד',          desc: 'מה קורה מפגש אחרי מפגש, כמה זמן זה לוקח ולמי מתאים.' },
             { href: '/blog/eich-livchor-metapel-regashi-layeled', title: 'איך לבחור מטפל רגשי לילד',    desc: 'השאלות שחשוב לשאול לפני שמתחילים תהליך.' },
+            { href: '/blog/lachatz-chevrati-naarot',   title: 'לחץ חברתי אצל נערות',                desc: 'הרשתות, ההשוואה, ואיך עוזרים לבת בלי לאבד קשר.' },
+            { href: '/blog/hitbagrut-regashit-banot',  title: 'התבגרות רגשית אצל בנות',             desc: 'מה קורה בגיל ההתבגרות ואיך מלווים.' },
+            { href: '/blog/harada-hevratit-nashim',    title: 'חרדה חברתית אצל נשים',               desc: 'למה זה לא ביישנות, ומה אפשר לעשות.' },
+            { href: '/blog/shchikat-imahot',           title: 'שחיקת אמהות',                         desc: 'כשנותנות הכול ולא נשאר לעצמכן כלום.' },
           ]}
         />
 
