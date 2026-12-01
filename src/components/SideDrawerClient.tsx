@@ -124,6 +124,7 @@ export default function SideDrawerClient() {
         aria-modal="true"
         aria-label="טופס יצירת קשר מהיר"
         aria-hidden={!isOpen}
+        inert={!isOpen}
         style={{
           backgroundColor: C.cream,
           borderLeft:      `1px solid ${C.border}`,

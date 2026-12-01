@@ -283,7 +283,9 @@ export default function Home() {
               alt="גאולה אלון, מטפלת רגשית ומנהלת המרכז, כנפיים לעוף"
               fill
               className="object-cover"
-              priority
+              preload
+              loading="eager"
+              fetchPriority="high"
               sizes="(max-width: 768px) 280px, 340px"
             />
           </div>
