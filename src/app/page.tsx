@@ -234,6 +234,7 @@ export default function Home() {
       {/* ===== HEADER ===== */}
       <HeaderScrollClient />
 
+      <main id="main-content">
       {/* ===== HERO ===== */}
       <section
         className="relative overflow-hidden flex flex-col min-h-[calc(100dvh-80px)] md:min-h-screen"
@@ -875,6 +876,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      </main>
 
       {/* Site footer is rendered by the root layout */}
 
