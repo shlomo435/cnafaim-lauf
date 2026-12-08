@@ -224,6 +224,7 @@ export default function ParentGuidancePage() {
             { href: '/blog/mesurav-beit-sefer',      title: 'הילד לא רוצה ללכת לבית הספר',    desc: 'הסיבות לפי גיל, תסריט לבוקר ותוכנית חזרה הדרגתית.' },
             { href: '/blog/vitur-regashi-madrich',   title: 'ויסות רגשי בילדים: המדריך המלא', desc: 'למה ילדים מתפוצצים על דברים קטנים, וכלים לפי גיל.' },
             { href: '/metapel-regashi',              title: 'מטפלת רגשית',                    desc: 'כשצריך גם עבודה ישירה עם הילד.' },
+            { href: '/klafim',                       title: 'קלפים טיפוליים לילדים',          desc: 'קלפי "ניצוץ" לפתיחת שיחה רגשית בבית.' },
           ]}
         />
 
