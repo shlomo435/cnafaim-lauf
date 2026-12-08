@@ -33,7 +33,7 @@ const FAQ = [
 ];
 
 export const metadata: Metadata = {
-  title: 'טיפול רגשי בזום לילדים, נערות ונשים | כנפיים לעוף',
+  title: 'מטפלת רגשית בזום - טיפול רגשי לילדים, נערות ונשים | כנפיים לעוף',
   description:
     'טיפול רגשי בזום עם גאולה אלון - מפגשים מקוונים לילדים, נערות ונשים מכל הארץ. למי זה מתאים, איך נראה מפגש, מה מכינים בבית, ושילוב עם מפגשים בנתיבות.',
   keywords: [
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'טיפול רגשי בזום לילדים, נערות ונשים | כנפיים לעוף',
+    title: 'מטפלת רגשית בזום - טיפול רגשי לילדים, נערות ונשים | כנפיים לעוף',
     description: 'מפגשים טיפוליים מקוונים מכל מקום בארץ - לילדים, נערות ונשים. עם אפשרות לשילוב מפגשים בנתיבות.',
     url: PAGE_URL,
     type: 'article',
@@ -131,7 +131,7 @@ export default function OnlineTherapyPage() {
         <div className="w-16 h-0.5 mb-6 mr-auto" style={{ background: `linear-gradient(to left, ${C.rose}55, ${C.rose})` }} />
 
         <h1 className="font-display text-4xl md:text-5xl font-medium text-right mb-6 leading-tight" style={{ color: C.textDark, letterSpacing: '-0.02em' }}>
-          טיפול רגשי בזום - מהבית שלכם, מכל מקום בארץ
+          מטפלת רגשית בזום - טיפול רגשי מהבית, מכל מקום בארץ
         </h1>
 
         <div className="space-y-5 text-right">
