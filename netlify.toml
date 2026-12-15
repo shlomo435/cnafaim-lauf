@@ -73,6 +73,15 @@
   status = 301
   force = true
 
+# /blog/hora-metatenet (523 words, no sources) targeted the bare head term
+# "הוראה מתקנת" that /methods/remedial owns, and the service page already
+# covers the tutor-vs-remedial difference in depth. Folded into it (Dec 2026).
+[[redirects]]
+  from = "/blog/hora-metatenet"
+  to = "/methods/remedial"
+  status = 301
+  force = true
+
 # The 28 ad-hoc blog tags were consolidated onto 9 canonical ones, retiring 26 tag
 # archive URLs that Google still has queued.
 #

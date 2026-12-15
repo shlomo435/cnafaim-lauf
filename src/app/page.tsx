@@ -259,7 +259,7 @@ export default function Home() {
             className="text-xs font-semibold tracking-[0.24em] mb-2 uppercase"
             style={{ color: C.textMid }}
           >
-            מרכז טיפולי-לימודי
+            מרכז רגשי-לימודי
           </p>
 
           {/* H1 heading - clamp corrected: min 1.8rem so it never shrinks below readable */}

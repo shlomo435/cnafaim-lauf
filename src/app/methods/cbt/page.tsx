@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   // "cbt לילדים" and "טיפול קוגניטיבי התנהגותי בילדים" both draw impressions and
   // no clicks, and the old title said neither "לילדים" nor who the page is for -
   // it opened with the service area. It also carried two separators (| and -).
-  title: 'טיפול CBT לילדים בנתיבות ובדרום | כנפיים לעוף',
+  title: 'טיפול CBT בנתיבות ובדרום - לילדים ולנוער | כנפיים לעוף',
   description:
     'טיפול CBT בנתיבות, בדרום ובזום - לחרדה, דאגנות וביטחון עצמי לילדים, נערות ונשים. כלים מעשיים כבר מהפגישות הראשונות. גאולה אלון, מעל 20 שנות ניסיון.',
   keywords: [

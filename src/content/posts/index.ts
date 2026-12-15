@@ -3,7 +3,6 @@ import { post as avchunDidaktiMadrichHorim } from './avchun-didakti-madrich-hori
 import { post as eichLivchorMetapelRegashiLayeled } from './eich-livchor-metapel-regashi-layeled';
 import { post as ksheiKriyaYelad } from './kshei-kriya-yelad';
 import { post as viturRegashiMadrich } from './vitur-regashi-madrich';
-import { post as horaMetatenet } from './hora-metatenet';
 import { post as yaldaLoOhevetAtzmah } from './yalda-lo-ohevet-atzmah';
 import { post as mesuravBeitSefer } from './mesurav-beit-sefer';
 import { post as cbtYelad } from './cbt-yelad';
@@ -37,7 +36,6 @@ export const allPosts: Post[] = [
   eichLivchorMetapelRegashiLayeled,
   ksheiKriyaYelad,
   viturRegashiMadrich,
-  horaMetatenet,
   yaldaLoOhevetAtzmah,
   mesuravBeitSefer,
   cbtYelad,

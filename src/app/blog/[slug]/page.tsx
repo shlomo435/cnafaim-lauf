@@ -371,7 +371,7 @@ export default async function BlogPostPage({
     publisher: {
       '@type': 'Organization',
       '@id': SCHEMA_IDS.organization,
-      name: 'כנפיים לעוף - מרכז טיפולי-לימודי',
+      name: 'כנפיים לעוף - מרכז רגשי-לימודי',
       logo: { '@type': 'ImageObject', url: 'https://cnafim-lauf.co.il/logo.jpg' },
     },
     datePublished: post.date,

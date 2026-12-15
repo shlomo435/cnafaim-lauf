@@ -20,7 +20,7 @@ const graph = {
     {
       '@type': ['LocalBusiness', 'ProfessionalService'],
       '@id': SCHEMA_IDS.organization,
-      name: `${SITE_NAME} - מרכז טיפולי-לימודי`,
+      name: `${SITE_NAME} - מרכז רגשי-לימודי`,
       description:
         'מרכז רגשי-לימודי בנתיבות - הוראה מתקנת, טיפול רגשי ואבחונים לימודיים לילדים, נערות ונשים. שירות בכל אזור הדרום וגם בזום.',
       url: `${SITE_URL}/`,
@@ -60,10 +60,10 @@ const graph = {
       description:
         'מטפלת רגשית ומאבחנת לימודית, בעלת תואר שני בחינוך ומעל עשרים שנות ניסיון עם ילדים, נערות ונשים.',
       url: `${SITE_URL}/metapel-regashi`,
-      image: OG_IMAGE,
+      image: `${SITE_URL}/founder_portrait.jpg`,
       knowsAbout: [
         'CBT טיפול קוגניטיבי-התנהגותי',
-        'NLP תכנות נוירו-לשוני',
+        'NLP ניתוב לשוני פיזיולוגי (תכנות נוירו-לשוני)',
         'EMR עיבוד רגשי בתנועות עיניים',
         'הוראה מתקנת',
         'אבחון דידקטי',
